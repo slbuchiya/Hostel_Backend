@@ -1,0 +1,226 @@
+{
+  "students": [
+    {
+      "id": 1769947966484,
+      "name": "BUCHIYA SACHIN",
+      "course": "BCA",
+      "percentage": "68",
+      "city": "VADVA KANYA",
+      "roomNo": "A-6",
+      "studentMobile": "9099490428",
+      "parentMobile": "6359080237"
+    },
+    {
+      "id": 1769947994317,
+      "name": "SIJU HITESH",
+      "course": "BA",
+      "percentage": "58",
+      "city": "DEVPAR",
+      "roomNo": "A-6",
+      "studentMobile": "9106822082",
+      "parentMobile": "9909988088"
+    },
+    {
+      "id": 1769948036701,
+      "name": "PAYAN MANJI",
+      "course": "BA",
+      "percentage": "81",
+      "city": "VANG",
+      "roomNo": "A-6",
+      "studentMobile": "9313722395",
+      "parentMobile": "6606655055"
+    },
+    {
+      "id": 1769948170209,
+      "name": "PAYAN KARAN",
+      "course": "GNM",
+      "percentage": "65",
+      "city": "RAMPAR",
+      "roomNo": "A-34",
+      "studentMobile": "2202266066",
+      "parentMobile": "5505566066"
+    },
+    {
+      "id": 1769948361329,
+      "name": "LEUVA DEVENDRA",
+      "course": "BA",
+      "percentage": "75",
+      "city": "RAMPAR",
+      "roomNo": "A-7",
+      "studentMobile": "2200211011",
+      "parentMobile": "5505522022"
+    },
+    {
+      "id": 1769948913357,
+      "name": "BUCHIYA VIVEK",
+      "course": "GNM",
+      "percentage": "65",
+      "city": "VADVA KANYA",
+      "roomNo": "A-34",
+      "studentMobile": "6351980079",
+      "parentMobile": "9512354638"
+    },
+    {
+      "id": 1769948955811,
+      "name": "MERIYA NILESH",
+      "course": "GNM",
+      "percentage": "70",
+      "city": "RAMPAR",
+      "roomNo": "A-34",
+      "studentMobile": "8808845454",
+      "parentMobile": "8808877077"
+    }
+  ],
+  "mess": {
+    "Mon": {
+      "bf": "Poha, Chai",
+      "lunch": "Roti, Dal, Rice, Kathod, Sabji, Chhas",
+      "dinner": "Khichdi, Sabji, Chhas, Roti"
+    },
+    "Tue": {
+      "bf": "Ganthiya, Chai",
+      "lunch": "Roti, Dal, Rice Kathod Sabji, Chhas",
+      "dinner": "Khichdi, Sabji, Chhas, Roti"
+    },
+    "Wed": {
+      "bf": "Mumra, Chai",
+      "lunch": "Roti, Dal, Rice Kathod Sabji, Chhas",
+      "dinner": "Khichdi, Sabji, Chhas, Roti"
+    },
+    "Thu": {
+      "bf": "Poha, Chai",
+      "lunch": "Roti, Dal, Rice Kathod Sabji, Chhas",
+      "dinner": "Khichdi, Sabji, Chhas, Roti"
+    },
+    "Fri": {
+      "bf": "Chana, Chai",
+      "lunch": "Roti, Dal, Rice Kathod Sabji, Chhas",
+      "dinner": "Khichdi, Sabji, Chhas, Roti"
+    },
+    "Sat": {
+      "bf": "Chevdo, Chai",
+      "lunch": "Roti, Dal, Rice Kathod Sabji, Chhas",
+      "dinner": "Khichdi, Sabji, Chhas, Roti"
+    },
+    "Sun": {
+      "bf": "Biscuit, Chai",
+      "lunch": "Roti, Dal, Rice Kathod Sabji, Chhas",
+      "dinner": "Khari Bhaat, Chaas"
+    }
+  },
+  "complaints": [
+    {
+      "id": 1,
+      "student": "Rahul Patel",
+      "issue": "Fan not working in A-101",
+      "status": "Resolved",
+      "date": "2023-10-01"
+    },
+    {
+      "id": 1769948267339,
+      "status": "Resolved",
+      "date": "2026-02-01",
+      "issue": "DAAAAF"
+    }
+  ],
+  "gallery": [
+    {
+      "id": 1769284733385,
+      "title": "ambedkar jayanti",
+      "imageUrl": "http://localhost:5000/uploads/1769284733122.jpeg",
+      "date": "2026-01-24T19:58:53.385Z"
+    },
+    {
+      "id": 1769285140946,
+      "title": "",
+      "imageUrl": "http://localhost:5000/uploads/1769285140809.jpg",
+      "date": "2026-01-24T20:05:40.946Z"
+    },
+    {
+      "id": 1769285201129,
+      "title": "",
+      "imageUrl": "http://localhost:5000/uploads/1769285201054.jpg",
+      "date": "2026-01-24T20:06:41.129Z"
+    },
+    {
+      "id": 1769285499158.4749,
+      "title": "",
+      "imageUrl": "http://localhost:5000/uploads/1769285499059-380375767.jpeg",
+      "date": "2026-01-24T20:11:39.158Z"
+    },
+    {
+      "id": 1769285499160.7014,
+      "title": "",
+      "imageUrl": "http://localhost:5000/uploads/1769285499104-117947064.jpg",
+      "date": "2026-01-24T20:11:39.160Z"
+    },
+    {
+      "id": 1769285499160.655,
+      "title": "",
+      "imageUrl": "http://localhost:5000/uploads/1769285499123-352572578.jpg",
+      "date": "2026-01-24T20:11:39.160Z"
+    },
+    {
+      "id": 1769360801943.368,
+      "title": "",
+      "imageUrl": "http://localhost:5000/uploads/1769360801713-892537129.JPG",
+      "date": "2026-01-25T17:06:41.943Z"
+    },
+    {
+      "id": 1769360801943.5159,
+      "title": "",
+      "imageUrl": "http://localhost:5000/uploads/1769360801843-472744600.jpg",
+      "date": "2026-01-25T17:06:41.943Z"
+    },
+    {
+      "id": 1769360801943.0679,
+      "title": "",
+      "imageUrl": "http://localhost:5000/uploads/1769360801867-512396469.jpg",
+      "date": "2026-01-25T17:06:41.943Z"
+    },
+    {
+      "id": 1769360801943.806,
+      "title": "",
+      "imageUrl": "http://localhost:5000/uploads/1769360801893-76670994.jpg",
+      "date": "2026-01-25T17:06:41.943Z"
+    },
+    {
+      "id": 1769360801943.038,
+      "title": "",
+      "imageUrl": "http://localhost:5000/uploads/1769360801913-503127821.jpg",
+      "date": "2026-01-25T17:06:41.943Z"
+    },
+    {
+      "id": 1769577857423.1812,
+      "title": "madadpir",
+      "category": "Events",
+      "imageUrl": "http://localhost:5000/uploads/1769577857338-271078556.jpg",
+      "date": "2026-01-28T05:24:17.424Z"
+    },
+    {
+      "id": 1769577932851.1611,
+      "title": "",
+      "category": "Library",
+      "imageUrl": "http://localhost:5000/uploads/1769577932646-871935690.jpg",
+      "date": "2026-01-28T05:25:32.851Z"
+    }
+  ],
+  "banners": [
+    {
+      "id": 1769575671021,
+      "imageUrl": "http://localhost:5000/uploads/1769575670956-445161496.jpg"
+    },
+    {
+      "id": 1769575695157,
+      "imageUrl": "http://localhost:5000/uploads/1769575695146-115340440.jpeg"
+    },
+    {
+      "id": 1769575702208,
+      "imageUrl": "http://localhost:5000/uploads/1769575702205-697142824.jpeg"
+    },
+    {
+      "id": 1769577718523,
+      "imageUrl": "http://localhost:5000/uploads/1769577718417-236018863.jpg"
+    }
+  ]
+}
